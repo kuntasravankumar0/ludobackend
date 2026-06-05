@@ -10,7 +10,6 @@ import org.springframework.web.bind.annotation.*;
 
 @RestController
 @RequestMapping("/api/rooms")
-@CrossOrigin()
 @RequiredArgsConstructor
 public class RoomController {
     private static final org.slf4j.Logger log = org.slf4j.LoggerFactory.getLogger(RoomController.class);
